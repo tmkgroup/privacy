@@ -21,7 +21,6 @@ order: 220
 ---
 
 <article class="app-policy">
-  <p class="app-back"><a href="{{ '/' | relative_url }}">← All policies</a></p>
   <header class="app-header">
     <h1>Asia Calendar — Privacy Policy</h1>
     <p class="app-meta">
