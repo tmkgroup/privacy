@@ -51,7 +51,7 @@ order: 111
       <li>Device and account identifiers (such as the Android advertising ID and app set ID)</li>
     </ul>
 
-    <p>This data is encrypted in transit. Where required by law (for example in the EEA, the UK, and Switzerland), the App asks for your consent before personalised ads are shown, and you can change your choice at any time from the “Ad Choices” button in the App’s Settings. You can reset or delete your advertising ID in your device settings.</p>
+    <p>This data is encrypted in transit. On iOS, the App requests only non-personalised ads. On Android, where required by law (for example in the EEA, the UK, and Switzerland), the App asks for your consent before personalised ads are shown, and you can change your choice at any time from the “Ad Choices” button in the App’s Settings. You can reset or delete your advertising ID in your device settings.</p>
 
     <ul>
       <li>Google’s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
