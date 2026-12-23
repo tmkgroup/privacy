@@ -3,10 +3,10 @@
 # advertisers, which is wrong for an app with AdMob. Every statement was read from the game code on 2026-12-22.
 layout: default
 permalink: /mergebistro/
-title: "Merge Bistro — Privacy Policy"
-description: "Privacy policy for Merge Bistro."
+title: "Merge Brasserie — Privacy Policy"
+description: "Privacy policy for Merge Brasserie."
 last_updated: 2026-12-22
-app_name: "Merge Bistro"
+app_name: "Merge Brasserie"
 app_subtitle: Merge and restaurant restoration game
 app_id: com.tmkgroup.mergebistro
 data_collected: "No account. Progress stays on your device. Google AdMob ads and Unity crash diagnostics collect device data."
@@ -16,7 +16,7 @@ order: 210
 <article class="app-policy">
   <p class="app-back"><a href="{{ '/' | relative_url }}">← All policies</a></p>
   <header class="app-header">
-    <h1>Merge Bistro — Privacy Policy</h1>
+    <h1>Merge Brasserie — Privacy Policy</h1>
     <p class="app-meta">
       <span>Bundle ID: <code>com.tmkgroup.mergebistro</code></span>
       <span>Effective date: 2026-12-22</span>
@@ -25,7 +25,7 @@ order: 210
 
 <div markdown="1">
 
-This Privacy Policy explains how the mobile game **Merge Bistro** ("the App"), published by **TMK Tech Group** ("we", "us"), handles information. The App is not directed to children under 13.
+This Privacy Policy explains how the mobile game **Merge Brasserie** ("the App"), published by **TMK Tech Group** ("we", "us"), handles information. The App is not directed to children under 13.
 
 ## 1. Information we do not collect
 
