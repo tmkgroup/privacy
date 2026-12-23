@@ -6,11 +6,14 @@
 # Idle/IdleHost.cs (nút "x2 Watch ad" ở thưởng ngoại tuyến), Island/UI/ShopPanels.cs (Cài đặt: Remove ads / Restore purchases / Privacy Settings;
 # hiện mã thiết bị trên màn Cài đặt, không gửi đi). Không có UnityWebRequest/HttpClient trong Assets/IsleGenesis/Scripts, không gọi ATT.
 # Anh Truc 2026-11-17: "build ipa".
+# 2026-12-23 cập nhật theo bản đã soát với mã Isle Genesis/Tools~/store/privacy_moi.html: iOS chỉ xin quảng cáo không cá nhân hoá
+# (Packages/com.tmkgroup.monetize/Runtime/TmkAds.cs:140 npa=1), TmkStore lưu mã giao dịch trên máy, có gói ngọc / vật tư tiêu hao.
+# Anh Truc 2026-12-23: "Đăng trang quyền riêng tư đi".
 layout: default
 permalink: /islegenesis/
 title: "Isle Genesis — Privacy Policy"
 description: "Privacy policy for Isle Genesis."
-last_updated: 2026-11-17
+last_updated: 2026-12-23
 app_name: "Isle Genesis"
 app_subtitle: Island farming adventure
 app_id: com.tmkgroup.islegenesis
@@ -24,7 +27,7 @@ order: 200
     <h1>Isle Genesis — Privacy Policy</h1>
     <p class="app-meta">
       <span>Bundle ID: <code>com.tmkgroup.islegenesis</code></span>
-      <span>Effective date: 2026-11-17</span>
+      <span>Effective date: 2026-12-23</span>
     </p>
   </header>
 
@@ -39,7 +42,7 @@ This Privacy Policy explains how the mobile game **Isle Genesis** ("the App"), p
 
 ## 2. Information stored only on your device
 
-The App saves your game progress on your device: your islands, buildings, items, resources, quests, settings, and whether you have removed ads. This information stays on your device and is not sent to us. Uninstalling the App removes it. The Settings screen shows your device's identifier for your own reference; the App does not send it anywhere.
+The App saves your game progress on your device: your islands, buildings, items, resources, quests, settings, whether you have removed ads, and the transaction numbers of completed purchases, so that a purchase is never delivered twice. This information stays on your device and is not sent to us. Uninstalling the App removes it.
 
 ## 3. Internet connections
 
@@ -54,16 +57,16 @@ The App shows ads using the Google Mobile Ads SDK (Google AdMob). According to G
 - Diagnostic information (performance of the App and the SDK)
 - Device and account identifiers (such as the advertising ID and app set ID)
 
-This data is encrypted in transit. Where required by law (for example in the EEA, the UK, and Switzerland), the App asks for your consent before personalised ads are shown, and you can change your choice at any time from the "Privacy Settings" button in Settings. The App does not ask for permission to track you across other companies' apps and websites. You can reset or delete your advertising ID in your device settings.
+This data is encrypted in transit. On iPhone and iPad, the App requests only non-personalised ads. On Android, where required by law (for example in the EEA, the UK, and Switzerland), the App asks for your consent before personalised ads are shown, and you can change your choice at any time from the privacy choices button in Settings. The App does not ask for permission to track you across other companies' apps and websites. You can reset or delete your advertising ID in your device settings.
 
 The App does not show banner ads. It only shows a short video ad when you choose to watch one for a reward (for example, doubling the gold you earned while you were away).
 
 - Google's privacy policy: <https://policies.google.com/privacy>
 - How Google uses data from partner apps: <https://policies.google.com/technologies/partner-sites>
 
-## 5. In-app purchase
+## 5. In-app purchases
 
-The App offers one optional purchase, "Remove ads", a subscription that renews automatically every 3 months until you cancel. With it, you get the rewards without watching the video ads. Payment is handled entirely by the Apple App Store or Google Play; we do not receive your payment details. The App only records on your device that ads have been removed, and the "Restore purchases" button asks the store to confirm a previous purchase.
+All purchases are optional. The App offers packs of gems and supplies, which are used up in the game, and "Remove ads", a subscription that renews automatically every 3 months until you cancel. With the subscription, you get the rewards without watching the video ads. Payment is handled entirely by the Apple App Store or Google Play; we do not receive your payment details. The App records completed purchases only on your device. The "Restore purchases" button asks the store to confirm a "Remove ads" subscription; packs that were already used cannot be restored.
 
 ## 6. Children
 
