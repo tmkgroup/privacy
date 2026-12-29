@@ -23,7 +23,7 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 ## Anguilla
 
 - [Public Holidays Regulations, Revised Regulations of Anguilla P130-1 (Showing the Law as at 15 December 2010; consolidates R.A. 5/2010)](https://gov.ai/Legislation/Regulations/P130-Public%20Holidays%20Regulations.pdf)
-- [Government of Anguilla - public holidays for 2026](https://gov.ai/service/public-holidays-for-2026)
+- [Government of Anguilla - public holidays for 2026](https://gov.ai/storage/documents/2026-01-15-060749_1582270781.pdf)
 - [Public Holidays Act, R.S.A. c. P130 (Showing the Law as at 15 December 2000)](https://gov.ai/Legislation/Acts/P130-Public%20Holidays%20Act.pdf)
 
 ## Antigua & Barbuda
@@ -76,7 +76,7 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Bolivia
 
-- [Decreto Supremo N° 2750, de 1 de mayo de 2016 — calendario y traslado de feriados nacionales](http://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/153653)
+- [Decreto Supremo N° 2750, de 1 de mayo de 2016 — calendario y traslado de feriados nacionales](https://www.bcb.gob.bo/webdocs/01_resoluciones/RD%20052%202024_0.pdf#page=55)
 - [Decreto Supremo N° 5019, de 13 de septiembre de 2023 — modifica DS 2750](https://www.gacetaoficialdebolivia.gob.bo/gob-normas/html/169203)
 - [Decreto Supremo N° 5521, de 13 de enero de 2026 — feriados adicionales, traslados y calendario 2026](https://www.gacetaoficialdebolivia.gob.bo/gob-normas/html/281038)
 
@@ -129,8 +129,8 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 - [Ley 19.973 — Establece feriados (feriados obligatorios e irrenunciables del comercio) (2004)](https://www.bcn.cl/leychile/navegar?idNorma=230132)
 - [Ley 21.791 — restablece el denominado 'feriado bancario' (2025)](https://www.bcn.cl/leychile/navegar?idNorma=1219578)
 - [SHOA — Luz y Oscuridad: 'SOLSTICIOS Y EQUINOCCIOS 2026'](https://www.shoa.cl/php/luzyobscuridad.php?idioma=es)
-- [SHOA — Noticias 2025: 'SOLSTICIO DE INVIERNO 20 DE JUNIO DEL 2025'](https://www.shoa.cl/php/columna-noticias.php?anno=2025&idioma=es&pagina=5)
-- [SHOA — Noticias 2026: 'SOLSTICIO DE INVIERNO 21 DE JUNIO DEL 2026'](https://www.shoa.cl/php/columna-noticias.php?anno=2026&idioma=es&pagina=3)
+- [SHOA — Noticias 2025: 'SOLSTICIO DE INVIERNO 20 DE JUNIO DEL 2025'](https://www.shoa.cl/php/detalle_noticia.php?id=2722)
+- [SHOA — Noticias 2026: 'SOLSTICIO DE INVIERNO 21 DE JUNIO DEL 2026'](https://www.shoa.cl/php/detalle_noticia.php?id=2886)
 - [Ley 16.840 (1968) — Art. 144 (suprime feriados)](https://www.bcn.cl/leychile/navegar?idNorma=28681)
 - [Ley 18.432 (1985) — Declara feriado legal anual el 29 de junio](https://www.bcn.cl/leychile/navegar?idNorma=29840)
 - [Ley 18.607 (1987) — Declara feriado legal anual Corpus Christi](https://www.bcn.cl/leychile/navegar?idNorma=29998)

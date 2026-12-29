@@ -10,3 +10,5 @@
 
 - [chaumy.sources](chuc_nang/chaumy.sources.md) · store.metadata.sources · chaumy/sources/index.md, chuc_nang/chaumy.sources.md, cau_truc.md
 <!-- TMK-FUNCTION-INDEX:END -->
+
+- 2026-12-29 · Codex · "Sửa lỗi đi" · Thay thêm 4 liên kết nguồn Anguilla/Bolivia/Chile đã đọc nội dung; sửa lỗi phân trang Chile trỏ sai bài. Giữ nguyên: mọi nhãn, ngày lễ, 56 nước, nguồn khác và trang app khác. Chưa đạt toàn bộ kiểm tra Mỹ, chưa gửi duyệt. Files: chaumy/sources/index.md, chuc_nang/chaumy.sources.md.
