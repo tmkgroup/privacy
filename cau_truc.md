@@ -1,3 +1,12 @@
 # Privacy site change record
 
 - 2026-12-28 - Codex - "Vậy ship Mech Ascension đi, làm đúng quy trình mới cho cả Play và App Store." - Added mechascension/index.md and mechascension/support/index.md using existing Ash Haven policy and Shogi Clash support templates adapted to verified game code. Existing pages unchanged.
+
+- 2026-12-29 · Codex · "Lỗi ship play" · Sửa 7 URL nguồn Châu Mỹ (Bolivia 2, Brazil 5), đã đọc văn bản và đo 200 từ 3 nút Mỹ; giữ nguyên: nội dung luật, 56 nước, mọi URL khác và các app khác. Chưa gửi lại Play. Files: chaumy/sources/index.md, chuc_nang/chaumy.sources.md. [Hồ sơ](chuc_nang/chaumy.sources.md).
+
+
+<!-- TMK-FUNCTION-INDEX:BEGIN -->
+## Chỉ mục chức năng (tự sinh từ chuc_nang/*.md, không sửa tay)
+
+- [chaumy.sources](chuc_nang/chaumy.sources.md) · store.metadata.sources · chaumy/sources/index.md, chuc_nang/chaumy.sources.md, cau_truc.md
+<!-- TMK-FUNCTION-INDEX:END -->

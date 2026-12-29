@@ -77,16 +77,16 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 ## Bolivia
 
 - [Decreto Supremo N° 2750, de 1 de mayo de 2016 — calendario y traslado de feriados nacionales](http://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/153653)
-- [Decreto Supremo N° 5019, de 13 de septiembre de 2023 — modifica DS 2750](http://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/169203)
-- [Decreto Supremo N° 5521, de 13 de enero de 2026 — feriados adicionales, traslados y calendario 2026](http://www.gacetaoficialdebolivia.gob.bo/normas/descargarNrms/281038)
+- [Decreto Supremo N° 5019, de 13 de septiembre de 2023 — modifica DS 2750](https://www.gacetaoficialdebolivia.gob.bo/gob-normas/html/169203)
+- [Decreto Supremo N° 5521, de 13 de enero de 2026 — feriados adicionales, traslados y calendario 2026](https://www.gacetaoficialdebolivia.gob.bo/gob-normas/html/281038)
 
 ## Brazil
 
-- [Lei nº 662, de 6 de abril de 1949 — Declara feriados nacionais (art. 1º com redação da Lei nº 10.607/2002)](https://www.planalto.gov.br/ccivil_03/leis/l0662.htm)
-- [Lei nº 10.607, de 19 de dezembro de 2002 — Dá nova redação ao art. 1º da Lei nº 662/1949](https://www.planalto.gov.br/ccivil_03/leis/2002/l10607.htm)
-- [Lei nº 6.802, de 30 de junho de 1980 — Declara Feriado Nacional o Dia 12 de outubro, Consagrado a Nossa Senhora Aparecida](https://www.planalto.gov.br/ccivil_03/leis/l6802.htm)
-- [Lei nº 14.759, de 21 de dezembro de 2023 — Declara feriado nacional o Dia Nacional de Zumbi e da Consciência Negra](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14759.htm)
-- [Lei nº 9.093, de 12 de setembro de 1995 — Dispõe sobre feriados](https://www.planalto.gov.br/ccivil_03/leis/l9093.htm)
+- [Lei nº 662, de 6 de abril de 1949 — Declara feriados nacionais (art. 1º com redação da Lei nº 10.607/2002)](https://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-662-6-abril-1949-347136-normaatualizada-pl.html)
+- [Lei nº 10.607, de 19 de dezembro de 2002 — Dá nova redação ao art. 1º da Lei nº 662/1949](https://www2.camara.leg.br/legin/fed/lei/2002/lei-10607-19-dezembro-2002-473572-publicacaooriginal-1-pl.html)
+- [Lei nº 6.802, de 30 de junho de 1980 — Declara Feriado Nacional o Dia 12 de outubro, Consagrado a Nossa Senhora Aparecida](https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6802-30-junho-1980-357065-publicacaooriginal-1-pl.html)
+- [Lei nº 14.759, de 21 de dezembro de 2023 — Declara feriado nacional o Dia Nacional de Zumbi e da Consciência Negra](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14759-21-dezembro-2023-795091-publicacaooriginal-170522-pl.html)
+- [Lei nº 9.093, de 12 de setembro de 1995 — Dispõe sobre feriados](https://www2.camara.leg.br/legin/fed/lei/1995/lei-9093-12-setembro-1995-348594-normaatualizada-pl.html)
 - [Portaria MGI nº 11.460, de 29 de dezembro de 2025 — Divulga os dias de feriados nacionais e estabelece os dias de ponto facultativo no ano de 2026 (DOU 30/12/2025, Edição 248, Seção 1, Página 59)](https://www.in.gov.br/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627)
 
 ## British Virgin Islands
