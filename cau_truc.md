@@ -12,3 +12,5 @@
 <!-- TMK-FUNCTION-INDEX:END -->
 
 - 2026-12-29 · Codex · "Sửa lỗi đi" · Thay thêm 4 liên kết nguồn Anguilla/Bolivia/Chile đã đọc nội dung; sửa lỗi phân trang Chile trỏ sai bài. Giữ nguyên: mọi nhãn, ngày lễ, 56 nước, nguồn khác và trang app khác. Chưa đạt toàn bộ kiểm tra Mỹ, chưa gửi duyệt. Files: chaumy/sources/index.md, chuc_nang/chaumy.sources.md.
+
+- 2026-12-29 21:36 · Codex · "Sửa hết rồi gửi duyệt lại" · Sửa 2 liên kết TCI công khai; thay nguồn Sint Maarten hết hiệu lực bằng bản hiện hành đã đọc. Giữ nguyên: ngày lễ, 56 nước, các nguồn khác và app khác. Chưa gửi duyệt. Files: chaumy/sources/index.md, chuc_nang/chaumy.sources.md.

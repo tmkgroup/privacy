@@ -353,7 +353,7 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Sint Maarten
 
-- [Sint Maarten - Landsverordening houdende vaststelling van regels inzake arbeidsduur, arbeidstijden en overwerk (Arbeidsregeling), Hoofdstuk 6, Artikel 23 - CVDR version 'Geldend van 04-10-2015 t/m 30-09-2022', marked 'vervallen per 01-10-2022'](https://lokaleregelgeving.overheid.nl/CVDR142704/5)
+- [Sint Maarten - Landsverordening houdende vaststelling van regels inzake arbeidsduur, arbeidstijden en overwerk (Arbeidsregeling), Hoofdstuk 6, Artikel 23 - CVDR682033/1, 'Geldend van 01-10-2022 t/m heden'](https://lokaleregelgeving.overheid.nl/CVDR682033/1)
 - [Government of Sint Maarten - Constitution Day on October 13th marks 15 years of Country status within the Dutch Kingdom](https://www.sintmaartengov.org/news/Pages/Constitution-Day-on-October-13th-marks-15-years--of-Country-status-within-the-Dutch-Kingdom.aspx)
 - [Government of Sint Maarten - Special Events & Projects, Calendar of Events 2026](https://www.sintmaartengov.org/Ministries/Departments/Pages/Events.aspx)
 
@@ -422,8 +422,8 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 ## Turks & Caicos Islands
 
 - [Public Holidays Ordinance, Cap. 21.02, Revised Edition showing the law as at 31 March 2021 (Attorney General's Chambers), section 2 and Schedule](https://www.gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2/fdocument?Itemid=9999)
-- [Public Holidays (Amendment) Act 2025 (Act 16 of 2025), Gazette 24th December 2025](https://www.gov.tc/agc/component/edocman/16-of-2025-public-holidays-amendment-act-2025/fdocument?Itemid=9999)
-- [Notice of Public Holiday (Legal Notice 18 of 2025) - His Majesty the King's Birthday 2025](https://www.gov.tc/agc/component/edocman/18-of-2025-public-holiday-2025-kings-birthday/fdocument?Itemid=9999)
+- [Public Holidays (Amendment) Act 2025 (Act 16 of 2025), Gazette 24th December 2025](https://www.gov.tc/agc/component/edocman/16-of-2025-public-holidays-amendment-act-2025?Itemid=)
+- [Notice of Public Holiday (Legal Notice 18 of 2025) - His Majesty the King's Birthday 2025](https://www.gov.tc/agc/component/edocman/18-of-2025-public-holiday-2025-kings-birthday?Itemid=)
 
 ## U.S. Virgin Islands
 
