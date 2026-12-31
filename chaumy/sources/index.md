@@ -173,7 +173,8 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Cuba
 
-- [Ley No. 116 "Código de Trabajo" (Gaceta Oficial de la República de Cuba, versión actualizada al 20 de febrero de 2020), Sección Cuarta (artículos 94-97) y Sección Quinta (artículo 100)](https://www.gacetaoficial.gob.cu/es/ley-no-116-codigo-de-trabajo)
+- [Cuba Travel — Días de conmemoración nacional y feriados en Cuba (INFOTUR, Granma): diez días nacionales, incluido Viernes Santo](https://www.cuba.travel/destinos/granma/horario-y-festividades)
+- [Cuba Travel — Días de conmemoración nacional y feriados en Cuba: traslado del descanso cuando el 1 de mayo o el 10 de octubre coinciden con domingo](https://www.cuba.travel/informacion-util/horarios-y-festividades)
 
 ## Curaçao
 
