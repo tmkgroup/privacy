@@ -334,8 +334,8 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 ## Paraguay
 
 - [Ley N° 7544 — Que determina los feriados nacionales de la República del Paraguay, se establecen los feriados móviles y se faculta al Poder Ejecutivo a instituir otros feriados en situaciones especiales (Congreso Nacional — SILpy, 3 de setiembre de 2025)](https://silpy.congreso.gov.py/web/descarga/ley-145843?preview=)
-- [Decreto (Ministerio del Interior) — declara feriado nacional el viernes 26 de diciembre de 2025 (Asunción, 3 de diciembre de 2025)](https://grupovierci.brightspotcdn.com/23/0b/b887cf2b40b0ad71ec3245a1e6c5/decreto5040.PDF)
-- [Decreto (Ministerio del Interior) — traslada el feriado nacional del 'Día de la Jura de la Constitución Nacional' al lunes 22 de junio de 2026](https://grupovierci.brightspotcdn.com/39/cd/808fd5cf4b2a91e60a5b066dcbd0/decreto-6215-traslado-feriado-20-al-22-de-junio.pdf)
+- [Instituto de Previsión Social — Circular PR/DTH N.º 091/2025: confirma el feriado nacional del 26 de diciembre de 2025 dispuesto por el Decreto N.º 5040/2025](https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1766090024.pdf#page=1)
+- [Agencia IP, 9 de junio de 2026 — traslado del feriado nacional de la Jura de la Constitución del 20 al 22 de junio de 2026](https://www.ip.gov.py/ip/2026/06/09/gobierno-traslada-feriado-por-la-jura-de-la-constitucion-de-1992-al-lunes-22/)
 - [Ley Nº 7544/2025 — Que determina los feriados nacionales de la República del Paraguay (Congreso Nacional — SILpy)](https://silpy.congreso.gov.py/web/descarga/ley-145843?preview=)
 
 ## Peru
