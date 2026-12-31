@@ -348,9 +348,8 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Puerto Rico
 
-- [OATRH Memorando Especial Núm. 12-2026 (17 de julio de 2026) - Días feriados durante el año natural 2027 (scanned image PDF)](https://docs.pr.gov/files/OATRH/Contenido%20Nuevo/Memos/ME%2012-2026..pdf)
-- [Ley Núm. 88 de 27 de junio de 1969, según enmendada - Ley para Transferir la Fecha de Celebración de Ciertos Días Feriados en Puerto Rico (1 L.P.R.A. § 84), OGP compilation Rev. 15 de abril de 2024](https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/88-1969.pdf)
-- [Ley Núm. 111 de 29 de julio de 2014, según enmendada - Ley del Día de las Mujeres y Hombres Próceres de Puerto Rico (1 L.P.R.A. § 85), OGP compilation Rev. 15 de abril de 2024](https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/111-2014.pdf)
+- [OATRH — Días feriados durante el año natural 2027 (17 de julio de 2026), calendario de la Rama Ejecutiva](https://docs.pr.gov/files/OATRH/Contenido%20Nuevo/Memos/ME%2012-2026..pdf)
+- [Junta de Relaciones del Trabajo de Puerto Rico — Decisión y Orden D-2018-1500 / 2018 DJRT 29, páginas 13–14: texto de la Ley 111-2014 sobre el artículo 387 del Código Político y la sección 1 de la Ley 88-1969 (antecedente legal; consultar el calendario OATRH anterior para 2027)](https://docs.pr.gov/files/JRT/DecisionesOrdenes/2018/Julio/AP-2015-01%20y%20AP-2015-176-%20AMA%20y%20TUAMA.pdf#page=13)
 
 ## Sint Maarten
 
