@@ -87,7 +87,7 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 - [Lei nº 6.802, de 30 de junho de 1980 — Declara Feriado Nacional o Dia 12 de outubro, Consagrado a Nossa Senhora Aparecida](https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6802-30-junho-1980-357065-publicacaooriginal-1-pl.html)
 - [Lei nº 14.759, de 21 de dezembro de 2023 — Declara feriado nacional o Dia Nacional de Zumbi e da Consciência Negra](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14759-21-dezembro-2023-795091-publicacaooriginal-170522-pl.html)
 - [Lei nº 9.093, de 12 de setembro de 1995 — Dispõe sobre feriados](https://www2.camara.leg.br/legin/fed/lei/1995/lei-9093-12-setembro-1995-348594-normaatualizada-pl.html)
-- [Portaria MGI nº 11.460, de 29 de dezembro de 2025 — Divulga os dias de feriados nacionais e estabelece os dias de ponto facultativo no ano de 2026 (DOU 30/12/2025, Edição 248, Seção 1, Página 59)](https://www.in.gov.br/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627)
+- [Ministério da Gestão e da Inovação em Serviços Públicos — Calendário oficial de feriados nacionais e pontos facultativos em 2026 (Portaria MGI nº 11.460, de 29 de dezembro de 2025)](https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026)
 
 ## British Virgin Islands
 
@@ -96,20 +96,20 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Canada
 
+- [Canada Revenue Agency — Public holidays (2026)](https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html)
+- [Canada.ca — Annual vacations and general holidays for employees working for federally regulated employers](https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html)
+- [Canada.ca Design System — Government of Canada signature](https://design.canada.ca/common-design-patterns/signature.html)
+- [Canadian International Trade Tribunal — "Holidays" for the purpose of Tribunal proceedings](https://www.citt-tcce.gc.ca/en/practices-and-procedures/holidays-purpose-tribunal-proceedings)
 - [Canada Labour Code (R.S.C., 1985, c. L-2), s. 166 "general holiday" (EN)](https://laws-lois.justice.gc.ca/eng/acts/L-2/page-23.html)
 - [Code canadien du travail (L.R.C. 1985, ch. L-2), art. 166 « jours fériés » (FR)](https://laws-lois.justice.gc.ca/fra/lois/L-2/page-23.html)
 - [Canada Labour Code s. 193(1)-(2) (EN) / art. 193(2) (FR)](https://laws-lois.justice.gc.ca/eng/acts/L-2/page-27.html)
 - [Holidays Act (R.S.C., 1985, c. H-5) / Loi instituant des jours de fête légale](https://laws-lois.justice.gc.ca/eng/acts/H-5/FullText.html)
 - [Interpretation Act (R.S.C., 1985, c. I-21), s. 35(1) "holiday"](https://laws-lois.justice.gc.ca/eng/acts/I-21/page-3.html)
 - [An Act to amend the Bills of Exchange Act, the Interpretation Act and the Canada Labour Code (National Day for Truth and Reconciliation), S.C. 2021, c. 11](https://laws-lois.justice.gc.ca/eng/acts/N-4.5/page-1.html)
-- [Canada Revenue Agency — Public holidays (2026)](https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html)
-- [Canada.ca — Annual vacations and general holidays for employees working for federally regulated employers](https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html)
-- [Canada.ca Design System — Government of Canada signature](https://design.canada.ca/common-design-patterns/signature.html)
-- [Canadian International Trade Tribunal — "Holidays" for the purpose of Tribunal proceedings](https://www.citt-tcce.gc.ca/en/practices-and-procedures/holidays-purpose-tribunal-proceedings)
 
 ## Caribbean Netherlands
 
-- [Arbeidswet 2000 BES (BWBR0028202), Hoofdstuk 6 Feestdagen, Artikel 23 - 'Geldend van 01-01-2025 t/m heden'](https://wetten.overheid.nl/BWBR0028202)
+- [Arbeidswet 2000 BES (BWBR0028202), Hoofdstuk 6 Feestdagen, Artikel 23 - 'Geldend van 01-01-2025 t/m heden'](https://wetten.overheid.nl/BWBR0028202/2025-01-01)
 - [Staatscourant 2019, 63152 - Regeling feestdagen ambtenaren BES (18 november 2019, in werking 1 januari 2020)](https://zoek.officielebekendmakingen.nl/stcrt-2019-63152.html)
 
 ## Cayman Islands
@@ -154,7 +154,7 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 - [Ley 51 de 1983 (Diciembre 6) — Por la cual se traslada el descanso remunerado de algunos días festivos](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954)
 - [Ley 2578 de 2026 — homenaje al municipio de Chiquinquirá; Art. 6 Fiesta Nacional (Diario Oficial No. 53.510 de 2 de junio de 2026)](http://www.secretariasenado.gov.co/senado/basedoc/ley_2578_2026.html)
-- [Ministerio de Hacienda y Crédito Público — Calendario de días festivos 2026](https://sedeelectronica.minhacienda.gov.co/SedeElectronica/info/inicio.do?formAction=btDiasInhabiles&target=print)
+- [Código Sustantivo del Trabajo, artículo 177 — días de fiesta de carácter civil o religioso con descanso remunerado (Secretaría del Senado)](http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr006.html)
 - [Ley 2347 de 2024 (febrero 8) — Por medio de la cual se establece el 12 de octubre de cada año como el Día de la Diversidad Étnica y Cultural de la nación colombiana (Diario Oficial No. 52.663 de 8 de febrero de 2024)](http://www.secretariasenado.gov.co/senado/basedoc/ley_2347_2024.html)
 - [Alcaldía Mayor de Bogotá — Estos son los días festivos del 2025, conoce el calendario oficial](https://bogota.gov.co/mi-ciudad/turismo/estos-son-los-dias-festivos-del-2025-conoce-el-calendario-oficial)
 
@@ -188,7 +188,7 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 - [Presidencia de la República Dominicana — Ministerio de Trabajo informa días feriados correspondientes al año 2026](https://presidencia.gob.do/noticias/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2026)
 - [Presidencia de la República Dominicana — Ministerio de Trabajo informa días feriados correspondientes al año 2023](https://presidencia.gob.do/noticias/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2023)
-- [Senado de la República Dominicana (memoria histórica) — Proyecto de ley que modifica los artículos 2 y 4 de la Ley No. 139-97 (considerandos describing Ley 139-97)](https://memoriahistorica.senadord.gob.do/bitstreams/5d299651-8149-4538-a974-7d4880deef30/download)
+- [Senado de la República Dominicana (memoria histórica) — Proyecto de ley que modifica los artículos 2 y 4 de la Ley No. 139-97 (considerandos describing Ley 139-97)](https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/5d299651-8149-4538-a974-7d4880deef30/content)
 
 ## Ecuador
 
@@ -203,14 +203,14 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 - [Registro Oficial Cuarto Suplemento Nº 316 (miércoles 1 de julio de 2026) — Decreto Ejecutivo No. 431 (25-06-2026)](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmRkZGY4NzItNTRhZi00MTFkLTkxYmMtNTZhMzI1NmY2OTdjLnBkZiJ9)
 - [Registro Oficial Octavo Suplemento Nº 380 (miércoles 30 de septiembre de 2026) — Decreto Ejecutivo No. 507](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZDZlNzE1YzgtODBmNy00ODgwLWI2MzktZmY0NTFmZGY3YWRmLnBkZiJ9)
 - [Código del Trabajo (Codificación No. 2005-017), consolidated text up to Registro Oficial 588-3S of 27-VI-2024, published by the Servicio de Rentas Internas (SRI), Dirección Nacional Jurídica](https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/a5c99ffe-c498-4722-b408-fe672321c82c/Codigo_Trabajo_act_27062024.pdf)
-- [Gobernación de la Provincia de Loja – Suspensión de jornada laboral este 20 de noviembre (Decreto Ejecutivo No. 507)](https://gobernacionloja.gob.ec/suspension-de-jornada-laboral-este-20-de-noviembre-impulsara-el-turismo-y-el-fiavl-2026/)
+- [Gobernación de la Provincia de Loja – Suspensión de jornada laboral este 20 de noviembre (Decreto Ejecutivo No. 507)](https://gobernacionloja.gob.ec/2026/09/22/suspension-de-jornada-laboral-este-20-de-noviembre-impulsara-el-turismo-y-el-fiavl-2026/)
 
 ## El Salvador
 
 - [Código de Trabajo, Decreto N° 15 (Asamblea Legislativa — Índice Legislativo, texto con reformas)](https://www.asamblea.gob.sv/sites/default/files/documents/decretos/AD778A29-F1B3-495E-AE19-E2B05D93685D.pdf)
 - [Decreto Legislativo N° 339 — 10 de mayo 'Día de la Madre' con asueto nacional remunerado (14/04/2016; D.O. N° 76, Tomo 411, 26/04/2016)](https://www.asamblea.gob.sv/sites/default/files/documents/decretos/67F9738A-3C6C-4A57-8610-EEA40234E516.pdf)
 - [Decreto Legislativo N° 208 — 17 de junio 'DIA DEL PADRE' con asueto remunerado (28/11/2012; D.O. N° 239, Tomo 397, 20/12/2012)](https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073305431_archivo_documento_legislativo.pdf)
-- [Ley de Asuetos, Vacaciones y Licencias de los Empleados Públicos, Decreto N° 17 (D.O. N° 56, Tomo 128, 7 de marzo de 1940), texto con reformas (Índice Legislativo, Asamblea Legislativa)](https://www.transparenciafiscal.gob.sv/downloads/pdf/DC5091_9_Ley_de_Asuetos_Vacaciones_y_Licencias_de_los_Empleados_Publicos.pdf)
+- [Ley de Asuetos, Vacaciones y Licencias de los Empleados Públicos, Decreto N° 17 (D.O. N° 56, Tomo 128, 7 de marzo de 1940), texto con reformas (Índice Legislativo, Asamblea Legislativa)](https://www.transparencia.gob.sv/descarga_archivo.php?id=NTU4NjQz&inst=558643)
 - [MTPS — Vocería oficial informa sobre derechos laborales en fechas de asueto (23/03/2026)](https://www.mtps.gob.sv/2026/03/23/voceria-oficial-informa-sobre-derechos-laborales-en-fechas-de-asueto/)
 - [MTPS — Inicia Plan de verificación del cumplimiento de ley en días de asueto, en el marco de las Vacaciones de Agosto (04/08/2025)](https://www.mtps.gob.sv/2025/08/04/inicia-plan-de-verificacion-del-cumplimiento-de-ley-en-dias-de-asueto-en-el-marco-de-las-vacaciones-de-agosto/)
 - [Superintendencia del Sistema Financiero de El Salvador — Calendario de cierres bancarios 2026 (17 de octubre de 2025)](https://ssf.gob.sv/2025/10/31/calendario-de-cierres-bancarios-2026/)
@@ -257,23 +257,23 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 ## Guyana
 
 - [Public Holidays Act, Chapter 19:07, Laws of Guyana (L.R.O. 1/2012; Act 25 of 1919, amended by 6 of 1967, 26 of 1969) — Ministry of Legal Affairs](https://mola.gov.gy//laws/Volume%206%20Cap.%2018.01%20-%2023.011696968337.pdf)
-- [Ministry of Home Affairs — NATIONAL HOLIDAYS 2025](https://moha.gov.gy/wp-content/uploads/2025/03/Public-Holiday.jpg)
-- [Ministry of Home Affairs — NATIONAL HOLIDAYS 2024](https://moha.gov.gy/wp-content/uploads/2023/11/National-Holidays-2024.jpg)
-- [MOHA Notification — Republic Day 2025 (dated February 06, 2025)](https://moha.gov.gy/wp-content/uploads/2025/02/480596574_954263676814048_6290723964119998359_n.jpg)
-- [MOHA Notification — Labour Day 2025 (dated April 22, 2025)](https://moha.gov.gy/wp-content/uploads/2025/04/494716166_1006076191632796_621949257717105666_n.jpg)
-- [MOHA Notification — Independence Day 2025 (dated April 22, 2025)](https://moha.gov.gy/wp-content/uploads/2025/05/holiday.jpg)
-- [MOHA Notification — Eid-ul-Adha 2025 (dated May 28, 2025)](https://moha.gov.gy/wp-content/uploads/2025/06/June-Public-Holiday.jpg)
-- [MOHA Notification — Youmun-Nabi 2025 (dated August 25, 2025)](https://moha.gov.gy/wp-content/uploads/2025/08/Youman-Nabi.png)
+- [Ministry of Home Affairs — Public Holidays notices, including Public Holidays 2027](https://moha.gov.gy/category/public-holidays/)
+- [Ministry of Home Affairs — NATIONAL HOLIDAYS 2024](https://moha.gov.gy/notice-of-national-holidays-2024/)
+- [MOHA Notification — Republic Day 2025 (dated February 06, 2025)](https://moha.gov.gy/notice-of-public-holiday-mashramani/)
+- [MOHA Notification — Labour Day 2025 (dated April 22, 2025)](https://moha.gov.gy/notice-of-public-holidays-2/)
+- [MOHA Notification — Independence Day 2025 (dated April 22, 2025)](https://moha.gov.gy/notice-of-public-holidays-3/)
+- [MOHA Notification — Eid-ul-Adha 2025 (dated May 28, 2025)](https://moha.gov.gy/notice-of-public-holidays-4/)
+- [MOHA Notification — Youmun-Nabi 2025 (dated August 25, 2025)](https://moha.gov.gy/notice-of-public-holiday-6/)
 - [MOHA — Notice of Public Holidays: Good Friday / Easter Monday 2026 (2026-04-02)](https://moha.gov.gy/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%9c%f0%9d%90%9e-%f0%9d%90%a8%f0%9d%90%9f-%f0%9d%90%8f%f0%9d%90%ae%f0%9d%90%9b%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9c-%f0%9d%90%87%f0%9d%90%a8/)
-- [MOHA Notification — Labour Day 2026 (dated April 20, 2026)](https://moha.gov.gy/wp-content/uploads/2026/04/681620530_1283592863881126_4210202222649079933_n.jpg)
-- [MOHA Notification — Arrival Day 2026 (dated April 20, 2026)](https://moha.gov.gy/wp-content/uploads/2026/04/681811317_1283608620546217_8566500485352038596_n.jpg)
-- [MOHA Notification — CARICOM Day 2026 (dated June 22, 2026)](https://moha.gov.gy/wp-content/uploads/2026/06/Holiday.jpg)
-- [MOHA Notification — Youmun-Nabi 2026 (dated August 14, 2026)](https://moha.gov.gy/wp-content/uploads/2026/08/Youmun-nabi-2026.pdf)
-- [MOHA Notification — Deepavali 2026 (dated October 12, 2026)](https://moha.gov.gy/wp-content/uploads/2026/10/DEEPAVALI-2026-PDF.pdf)
+- [MOHA Notification — Labour Day 2026 (dated April 20, 2026)](https://moha.gov.gy/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%9c%f0%9d%90%9e-%f0%9d%90%a8%f0%9d%90%9f-%f0%9d%90%8f%f0%9d%90%ae%f0%9d%90%9b%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9c-%f0%9d%90%87%f0%9d%90%a8-2/)
+- [MOHA Notification — Arrival Day 2026 (dated April 20, 2026)](https://moha.gov.gy/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%9c%f0%9d%90%9e-%f0%9d%90%a8%f0%9d%90%9f-%f0%9d%90%8f%f0%9d%90%ae%f0%9d%90%9b%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9c-%f0%9d%90%87%f0%9d%90%a8-3/)
+- [MOHA Notification — CARICOM Day 2026 (dated June 22, 2026)](https://moha.gov.gy/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%9c%f0%9d%90%9e-%f0%9d%90%a8%f0%9d%90%9f-%f0%9d%90%8f%f0%9d%90%ae%f0%9d%90%9b%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9c-%f0%9d%90%87%f0%9d%90%a8-4/)
+- [MOHA Notification — Youmun-Nabi 2026 (dated August 14, 2026)](https://moha.gov.gy/notice-of-public-holiday-7/)
+- [MOHA Notification — Deepavali 2026 (dated October 12, 2026)](https://moha.gov.gy/%f0%9d%90%8d%f0%9d%90%a8%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%9c%f0%9d%90%9e-%f0%9d%90%a8%f0%9d%90%9f-%f0%9d%90%8f%f0%9d%90%ae%f0%9d%90%9b%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9c-%f0%9d%90%87%f0%9d%90%a8-5/)
 
 ## Haiti
 
-- [La Constitution de la République d'Haïti du mars 1987 (Office de Management et des Ressources Humaines, gouv.ht)](https://www.omrh.gouv.ht/Media/Publications/1-Constitution/Constitution1987.pdf)
+- [La Constitution de la République d'Haïti du mars 1987 (art. 275-1, texte publié par l'OMPI / WIPO Lex)](https://www.wipo.int/wipolex/fr/text/217598)
 - [Past Events from March 17 – January 2, 2025 – Embassy of Haiti (Washington, D.C.)](https://www.haiti.org/events/list/?tribe-bar-date=2026-05-01&eventDisplay=past)
 - [Events – Embassy of Haiti (Washington, D.C.), May–October 2026](https://www.haiti.org/events/list/?tribe-bar-date=2026-05-01)
 
@@ -320,7 +320,6 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 - [Canal 6 — Lunes 2 de febrero, Feriado Nacional por el Día de la Reconciliación y la Paz en Nicaragua (27/01/2026)](https://canal6.com.ni/lunes-2-de-febrero-feriado-nacional-por-el-dia-de-la-reconciliacion-y-la-paz-en-nicaragua/)
 - [Canal 6 — Ministerio del Trabajo: 21 de febrero Feriado Nacional en Nicaragua (18/02/2026)](https://canal6.com.ni/ministerio-del-trabajo-21-de-febrero-feriado-nacional-en-nicaragua/)
 - [Canal 6 — Declaran el 20 de julio como día de reposición del feriado nacional del domingo 19 (14/07/2026)](https://canal6.com.ni/declaran-el-20-de-julio-como-dia-de-reposicion-del-feriado-nacional-del-domingo-19/)
-- [Ley No. 1272, La Gaceta No. 11, 20/01/2026 (Código del Trabajo Art. 66)](http://legislacion.asamblea.gob.ni/SILEG/Gacetas.nsf/15a7e7ceb5efa9c6062576eb0060b321/4aa0914f0a235df506258d85005e1f35)
 
 ## Panama
 
@@ -340,8 +339,8 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Peru
 
-- [Ley 31822 — Ley que modifica la Ley 16126 ... (publicada el 8 de julio de 2023 en El Peruano); Disposición Complementaria Modificatoria Primera: modifica el artículo 6 del Decreto Legislativo 713](https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31822-TXM.pdf)
-- [Ley Nº 31788 — Ley que declara feriado nacional el 7 de junio en conmemoración de la Batalla de Arica y del día de la Bandera (El Peruano, 15/06/2023)](https://busquedas.elperuano.pe/normaslegales/ley-que-declara-feriado-nacional-el-7-de-junio-en-conmemorac-ley-n-31788-2187453-1/)
+- [El Peruano (diario oficial) — Feriado del 23 de julio, declarado feriado nacional por la Ley N.° 31822](https://elperuano.pe/noticia/299593-feriado-del-23-de-julio-que-se-celebra-en-el-peru-y-quienes-descansan)
+- [Ley Nº 31788 — Ley que declara feriado nacional el 7 de junio en conmemoración de la Batalla de Arica y del día de la Bandera (El Peruano, 15/06/2023)](https://busquedas.elperuano.pe/dispositivo/NL/2187453-1)
 - [Feriados — Plataforma del Estado Peruano (gob.pe): Feriados 2026 + Feriados pasados 2026, 2025](https://www.gob.pe/feriados)
 - [Decreto Supremo N.° 042-2025-PCM — días no laborables compensables para los trabajadores del sector público, durante el año 2025 y enero del año 2026 (El Peruano, 03/04/2025)](https://busquedas.elperuano.pe/dispositivo/NL/2387094-1)
 - [Decreto Supremo N.° 075-2026-PCM — día no laborable compensable, sector público, 2026 (El Peruano, 16/05/2026)](https://busquedas.elperuano.pe/dispositivo/NL/2516156-2)
@@ -414,14 +413,15 @@ Americas & Caribbean Calendar is an independent app made by **TMK Tech Group**. 
 
 ## Trinidad & Tobago
 
-- [Public Holidays and Festivals Act, Chap. 19:05 (Ministry of Legal Affairs, unofficial version updated to December 31st 2014), sections 3-4 and Schedule](https://laws.gov.tt/ttdll-web2/revision/download/78757?type=act)
+- [Public Holidays and Festivals Act, Chap. 19:05 (Ministry of the Attorney General and Legal Affairs, unofficial version updated to December 31st 2016), sections 3-4 and Schedule](https://rgd.legalaffairs.gov.tt/laws2/alphabetical_list/lawspdfs/19.05.pdf)
 - [Legal Notice No. 68 of 2024 - Public Holidays and Festivals (Amendment to Schedule) Order, 2024](https://printery.gov.tt/e-gazette/2024/Legal%20Notices/Legal%20Notice%20No.%2068%20of%202024-Public%20Holidays%20and%20Festivals%20(Amendment%20to%20Schedule)%20Order.pdf)
 - [Legal Notice No. 25 of 2026 - Notification, Eid-ul-Fitr 2026](https://www.printery.gov.tt/e-gazette/2026/Legal%20Notices/Legal_Notice_No._25_of_2026.pdf)
 - [Legal Notice No. 832 of 2026 - Notification, Divali 2026](https://www.printery.gov.tt/e-gazette/2026/Legal%20Notices/Legal_Notice_No._832_of_2026.pdf)
 
 ## Turks & Caicos Islands
 
-- [Public Holidays Ordinance, Cap. 21.02, Revised Edition showing the law as at 31 March 2021 (Attorney General's Chambers), section 2 and Schedule](https://www.gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2/fdocument?Itemid=9999)
+- [Public Holidays Ordinance, Cap. 21.02, Revised Edition showing the law as at 31 December 2014 (Attorney General's Chambers), section 2 and Schedule](https://www.gov.tc/agc/component/edocman/21-02-public-holidays-ordinance-2)
+- [Public Holidays (Amendment) Ordinance 2020 (Ordinance 5 of 2020), Gazette 28th February 2020 - JAGS McCartney Day](https://www.gov.tc/agc/component/edocman/05-of-2020-public-holidays-amendment-ordinance?Itemid=)
 - [Public Holidays (Amendment) Act 2025 (Act 16 of 2025), Gazette 24th December 2025](https://www.gov.tc/agc/component/edocman/16-of-2025-public-holidays-amendment-act-2025?Itemid=)
 - [Notice of Public Holiday (Legal Notice 18 of 2025) - His Majesty the King's Birthday 2025](https://www.gov.tc/agc/component/edocman/18-of-2025-public-holiday-2025-kings-birthday?Itemid=)
 
